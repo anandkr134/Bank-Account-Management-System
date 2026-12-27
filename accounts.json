@@ -1,0 +1,22 @@
+[
+    {
+        "account_number": "100001",
+        "name": "Anuj",
+        "pin": "4321",
+        "balance": 100.0,
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 100.0,
+                "date": "26-12-2026 12:34:38"
+            }
+        ]
+    },
+    {
+        "account_number": "100002",
+        "name": "Amar",
+        "pin": "5432",
+        "balance": 0.0,
+        "transactions": []
+    }
+]
